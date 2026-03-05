@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users collection
+    match /users/{userId} {
+      // Any authenticated user can read user profiles (for contact list)
+      allow read: if request.auth != null;
+      // Only the user themselves can write their own profile
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Messages collection (for future chat history)
+    match /messages/{messageId} {
+      allow read, write: if request.auth != null;
+    }
+
+    // Call logs collection (for future call history)
+    match /callLogs/{logId} {
+      allow read: if request.auth != null &&
+        (resource.data.callerId == request.auth.uid ||
+         resource.data.receiverId == request.auth.uid);
+      allow create: if request.auth != null;
+    }
+  }
+}

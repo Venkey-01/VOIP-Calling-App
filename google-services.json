@@ -1,0 +1,78 @@
+{
+    "project_info": {
+        "project_number": "543263559660",
+        "project_id": "floxly-app-dev-01",
+        "storage_bucket": "floxly-app-dev-01.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:543263559660:android:32af6b5ef2a49f43affac9",
+                "android_client_info": {
+                    "package_name": "com.floxly.app"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "543263559660-1s419dr2936tjv5hchh3vofu2ev5d7ma.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.floxly.app",
+                        "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+                    }
+                },
+                {
+                    "client_id": "543263559660-71v5jkubnip192o6j20rb4vvvpsd1rcr.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.floxly.app",
+                        "certificate_hash": "b6641da1fd9b4a336969a30c6750ac3699412753"
+                    }
+                },
+                {
+                    "client_id": "543263559660-ctkst0hdsh5uuohhekldncboe1qbcm5l.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.floxly.app",
+                        "certificate_hash": "1454cf9c300c944e8c40d343d328393a5d3cbd3c"
+                    }
+                },
+                {
+                    "client_id": "543263559660-o6l5gf28sfa98ld4ne034gmiddqp1rf3.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.floxly.app",
+                        "certificate_hash": "84795f18c09b5585e513faf548df01a033f9ce8c"
+                    }
+                },
+                {
+                    "client_id": "543263559660-4fdp3j97mrlrg5o380nasermghjk8r56.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyDpqYfP_3f_cu2KgxPizXB9Ja47vPCxGiA"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "543263559660-4fdp3j97mrlrg5o380nasermghjk8r56.apps.googleusercontent.com",
+                            "client_type": 3
+                        },
+                        {
+                            "client_id": "543263559660-u215t3ivf9s95freev74vi2tvu20tksf.apps.googleusercontent.com",
+                            "client_type": 2,
+                            "ios_info": {
+                                "bundle_id": "com.floxly.app"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

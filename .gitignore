@@ -39,3 +39,17 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local env files
+.env
+.env*.local
+
+# IDE files
+.idea/
+
+# logs and temporary files
+*.txt
+*.log
+temp-app/
+folder_errors.md
+debug_info/
